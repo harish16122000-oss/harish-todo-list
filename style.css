@@ -1,0 +1,35 @@
+.h1{
+    font-family: serif;
+    font-weight: 900;
+}
+body{
+    background-image: url(./image/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.box{
+    padding: 10px 10px;
+    width: 500px;
+    margin-left: 400px;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+.btne{
+    border-radius: 10px;
+    
+}
+.aree{
+    margin-left: 400px;
+    margin-top: 10px;
+    font-size: 25px;
+}
+.rom{
+    height: 20px;
+    width: 30px;
+    margin-right: 10px;
+}
+.hes{
+    margin-left: 20px;
+}
