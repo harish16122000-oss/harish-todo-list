@@ -6,8 +6,7 @@ body{
     background-image: url(./image/bg.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    
-    
+
 }
 .box{
     padding: 10px 10px;
@@ -32,4 +31,7 @@ body{
 }
 .hes{
     margin-left: 20px;
+}
+ .done{
+    text-decoration: line-through;
 }

@@ -43,38 +43,60 @@
         var outputer = document.getElementById("inpu");
         var butt = document.getElementById("bten");
         var list = document.getElementById("lister");
-        butt.addEventListener("click", function(event){var lists = document.createElement("li");
+        butt.addEventListener("click", function(event){
+          const task = outputer.value.trim();
+          if(task ===""){
+            alert ("Please enter a task!");
+            return;
+          }
+            
+         var lists = document.createElement("li");
+
          var check = document.createElement("input");
            check.type= "checkbox"
            check.className="rom"
+            
           
             var ret = document.createElement("span");
-            ret.textContent= outputer.value;
+            ret.textContent= task;
+            ret.className= "mere"
             
 
             
            var spen = document.createElement("span");
            spen.innerHTML= `<i class="fa-solid fa-delete-left"></i>`;
            spen.className= "hes";
-          
+
+          spen.addEventListener("click",function(){
+           lists.style.backgroundColor = "red"
+            setTimeout(()=>{
+                lists.remove();
+            }, 300);
+            
+          });
 
            
            spen.addEventListener("click", function(event){
-            list.removeChild(lists);
+             
     
            })
+           check.addEventListener("change",function(){
+            lists.classList.toggle("done");
+            
+           })
+
             lists.appendChild(check);
-       lists.appendChild(ret)
+       lists.appendChild(ret);
         
-       lists.appendChild(spen)
-       list.appendChild(lists)
+       lists.appendChild(spen);
+       list.appendChild(lists);
+       outputer.value= "";
         lists.className= "aree"
      
         })
        </script>
 
-
-
+ 
 
 
 
